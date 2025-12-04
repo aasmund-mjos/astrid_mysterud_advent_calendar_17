@@ -48,7 +48,7 @@ def image_without_exif(img: Image.Image) -> BytesIO:
 
 
 def main():
-	st.set_page_config(page_title="Advent Calendar", layout="centered")
+	st.set_page_config(page_title="Christmas Calendar", layout="centered")
 
 	images_dir = Path("images")
 	image_paths = get_image_paths(images_dir)
